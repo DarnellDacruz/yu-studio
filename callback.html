@@ -1,0 +1,14 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Signing in - Yesterday, Unfortunately Studio</title><style>body{font-family:system-ui,sans-serif;max-width:680px;margin:48px auto;padding:0 16px;line-height:1.6;color:#1d2433;background:#f7f4ee}</style></head><body>
+<h1>Signing in to TikTok</h1>
+<p id="msg">Passing you back to the Studio tool on this computer...</p>
+<script>
+  // Hands the sign-in result to the owner's local tool. Only works on the owner's own computer.
+  var q = location.search;
+  if (q.indexOf("code=") > -1 || q.indexOf("error=") > -1) {
+    location.replace("http://localhost:8814/callback" + q);
+  } else {
+    document.getElementById("msg").textContent = "Nothing to pass on. Start again from the Studio tool.";
+  }
+</script>
+<p><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+</body></html>
